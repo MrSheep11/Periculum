@@ -6,5 +6,7 @@ public final class PericulumClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         // Add client-side setup here.
+
+
     }
 }

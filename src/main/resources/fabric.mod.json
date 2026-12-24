@@ -7,12 +7,20 @@
   "authors": [
     "MrSheep"
   ],
-  "contact": {},
+  "contact": {
+    "repo": "https://github.com/levim/Periculum"
+  },
   "license": "Attribution-NonCommercial-NoDerivatives 4.0 International",
   "environment": "client",
   "entrypoints": {
     "client": [
       "com.mrsheep.periculum.PericulumClient"
+    ]
+    "client": [
+      "com.mrsheep.periculum.client.PericulumClient"
+    ],
+    "main": [
+      "com.mrsheep.periculum.Periculum"
     ]
   },
   "mixins": [
