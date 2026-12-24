@@ -16,12 +16,6 @@
     "client": [
       "com.mrsheep.periculum.PericulumClient"
     ]
-    "client": [
-      "com.mrsheep.periculum.client.PericulumClient"
-    ],
-    "main": [
-      "com.mrsheep.periculum.Periculum"
-    ]
   },
   "mixins": [
     "periculum.mixins.json"
