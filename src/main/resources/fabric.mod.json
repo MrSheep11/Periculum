@@ -3,10 +3,12 @@
   "id": "periculum",
   "version": "${version}",
   "name": "Periculum",
-  "description": "",
-  "authors": [],
+  "description": "A library mod for Harry Potter | and the Wizarding world",
+  "authors": [
+    "MrSheep"
+  ],
   "contact": {},
-  "license": "All-Rights-Reserved",
+  "license": "Attribution-NonCommercial-NoDerivatives 4.0 International",
   "environment": "client",
   "entrypoints": {
     "client": [
